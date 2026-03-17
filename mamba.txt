@@ -1,0 +1,2 @@
+module load mamba/mamba1.4.2-environmentally
+mamba activate /lsweb/josef_sites/selecton/selecton-env
